@@ -1,0 +1,1 @@
+Nister's 5-point approach: http://www.ee.oulu.fi/research/imag/courses/Sturm/nister04.pdf
